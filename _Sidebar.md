@@ -1,4 +1,4 @@
-### Social Presence - TatvaSoft UK
+### Follow TatvaSoft UK on Social Media
 
 [Follow us on Twitter](https://twitter.com/tatvasoftuk)
 
