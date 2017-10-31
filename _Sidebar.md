@@ -1,3 +1,11 @@
-### Follow Us on Twitter
+### Social Presence - TatvaSoft UK
 
-<a href="https://twitter.com/tatvasoftuk?ref_src=twsrc%5Etfw" class="twitter-follow-button" data-show-count="false">Follow @tatvasoftuk</a><script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>
+[Follow us on Twitter](https://twitter.com/tatvasoftuk)
+
+[Follow Our Facebook Page](https://www.facebook.com/tatvasoftuk/)
+
+[Follow Us on G+](https://plus.google.com/108835405713857949363)
+
+[Follow Us on Pinterest](https://www.pinterest.com/tatvasoftuk/)
+
+
