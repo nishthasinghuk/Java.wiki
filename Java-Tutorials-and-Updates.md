@@ -1,4 +1,4 @@
-## Welcome to the Java Blog Wiki!
+## Welcome to the Java Wiki!
 
 The main purpose to share this wiki is to share all necessary information related to Java Tutorials, updates and News by TatvaSoft UK. You can read all tutorials and news here below:
 
