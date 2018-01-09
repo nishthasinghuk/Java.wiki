@@ -1,4 +1,4 @@
-## Welcome to TatvaSoft UK's Wiki!
+## Welcome to JAVA Wiki!
 
 The main purpose to create this wiki is to share all necessary information related to Java Updates, Tutorials and Develoment by [TatvaSoft UK](https://www.tatvasoft.co.uk/technology/java-development.php). You can read all tutorials and news here below:
 
