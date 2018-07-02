@@ -1,5 +1,5 @@
 ## Welcome to JAVA Wiki!
 
-The main purpose to create this wiki is to share all necessary information related to Java Updates, Tutorials and Develoment by [TatvaSoft UK](https://www.tatvasoft.co.uk/technology/java-development.php). You can read all tutorials and news here below:
+The main purpose to create this wiki is to share all necessary information related to Java Updates, Tutorials and Development by [TatvaSoft UK](https://www.tatvasoft.co.uk/technology/java-development.php). You can read all tutorials and news here below:
 
 * [What’s New in This Week’s Tech News Roundup?](https://github.com/nishthasinghuk/Java/wiki/What%E2%80%99s-New-in-This-Week%E2%80%99s-Tech-News-Roundup%3F)
